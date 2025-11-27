@@ -1,0 +1,23 @@
+gitignore
+# IDE files
+.idea/
+.DS_Store
+*.iml
+*.hprof
+
+# Build files
+.gradle/
+build/
+local.properties
+
+# Captures and logs
+captures/
+*.log
+
+# Keystore files
+*.jks
+*.keystore
+
+# Local configuration
+# This file contains the path to the SDK, which is specific to each machine.
+local.properties
